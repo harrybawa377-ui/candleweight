@@ -1,0 +1,3752 @@
+[
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":4198,
+    "current Weight":4198,
+    "Time":"09:15",
+    "Open":25929.2,
+    "High":25992.6,
+    "Low":25886.5,
+    "Close":25977.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":3266,
+    "current Weight":2333,
+    "Time":"09:16",
+    "Open":25974.1,
+    "High":25979.7,
+    "Low":25920.3,
+    "Close":25927.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":2696,
+    "current Weight":1556,
+    "Time":"09:17",
+    "Open":25929.3,
+    "High":25936.3,
+    "Low":25877.8,
+    "Close":25882.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":2284,
+    "current Weight":1050,
+    "Time":"09:18",
+    "Open":25881.2,
+    "High":25898.7,
+    "Low":25859.0,
+    "Close":25860.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":2019,
+    "current Weight":959,
+    "Time":"09:19",
+    "Open":25860.3,
+    "High":25867.8,
+    "Low":25851.2,
+    "Close":25860.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1841,
+    "current Weight":952,
+    "Time":"09:20",
+    "Open":25861.7,
+    "High":25878.4,
+    "Low":25840.9,
+    "Close":25841.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1699,
+    "current Weight":844,
+    "Time":"09:21",
+    "Open":25841.1,
+    "High":25848.2,
+    "Low":25821.7,
+    "Close":25827.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1599,
+    "current Weight":899,
+    "Time":"09:22",
+    "Open":25828.4,
+    "High":25845.7,
+    "Low":25820.0,
+    "Close":25843.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1512,
+    "current Weight":819,
+    "Time":"09:23",
+    "Open":25845.3,
+    "High":25846.3,
+    "Low":25817.2,
+    "Close":25819.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1438,
+    "current Weight":774,
+    "Time":"09:24",
+    "Open":25820.1,
+    "High":25821.7,
+    "Low":25783.7,
+    "Close":25784.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1422,
+    "current Weight":1253,
+    "Time":"09:25",
+    "Open":25782.6,
+    "High":25787.0,
+    "Low":25715.4,
+    "Close":25738.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1380,
+    "current Weight":925,
+    "Time":"09:26",
+    "Open":25737.5,
+    "High":25749.0,
+    "Low":25703.7,
+    "Close":25711.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1332,
+    "current Weight":755,
+    "Time":"09:27",
+    "Open":25708.8,
+    "High":25725.6,
+    "Low":25697.1,
+    "Close":25722.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1293,
+    "current Weight":778,
+    "Time":"09:28",
+    "Open":25723.8,
+    "High":25732.3,
+    "Low":25681.0,
+    "Close":25682.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1260,
+    "current Weight":808,
+    "Time":"09:29",
+    "Open":25685.5,
+    "High":25693.5,
+    "Low":25668.8,
+    "Close":25675.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1232,
+    "current Weight":800,
+    "Time":"09:30",
+    "Open":25674.9,
+    "High":25733.7,
+    "Low":25674.9,
+    "Close":25707.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1211,
+    "current Weight":879,
+    "Time":"09:31",
+    "Open":25709.2,
+    "High":25710.2,
+    "Low":25667.5,
+    "Close":25669.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1194,
+    "current Weight":916,
+    "Time":"09:32",
+    "Open":25671.1,
+    "High":25672.7,
+    "Low":25633.4,
+    "Close":25633.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1173,
+    "current Weight":783,
+    "Time":"09:33",
+    "Open":25635.9,
+    "High":25637.5,
+    "Low":25620.4,
+    "Close":25624.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1174,
+    "current Weight":1192,
+    "Time":"09:34",
+    "Open":25626.7,
+    "High":25626.9,
+    "Low":25572.2,
+    "Close":25573.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1159,
+    "current Weight":863,
+    "Time":"09:35",
+    "Open":25573.2,
+    "High":25612.7,
+    "Low":25567.3,
+    "Close":25583.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1139,
+    "current Weight":716,
+    "Time":"09:36",
+    "Open":25583.3,
+    "High":25656.3,
+    "Low":25576.5,
+    "Close":25645.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1130,
+    "current Weight":928,
+    "Time":"09:37",
+    "Open":25643.8,
+    "High":25696.0,
+    "Low":25641.5,
+    "Close":25695.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1109,
+    "current Weight":624,
+    "Time":"09:38",
+    "Open":25693.2,
+    "High":25715.7,
+    "Low":25691.4,
+    "Close":25713.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1090,
+    "current Weight":638,
+    "Time":"09:39",
+    "Open":25716.8,
+    "High":25716.8,
+    "Low":25669.8,
+    "Close":25685.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1073,
+    "current Weight":660,
+    "Time":"09:40",
+    "Open":25685.9,
+    "High":25686.8,
+    "Low":25642.2,
+    "Close":25647.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1067,
+    "current Weight":896,
+    "Time":"09:41",
+    "Open":25649.8,
+    "High":25662.0,
+    "Low":25635.8,
+    "Close":25657.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1049,
+    "current Weight":560,
+    "Time":"09:42",
+    "Open":25658.2,
+    "High":25673.5,
+    "Low":25645.1,
+    "Close":25665.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1029,
+    "current Weight":486,
+    "Time":"09:43",
+    "Open":25668.3,
+    "High":25705.6,
+    "Low":25663.5,
+    "Close":25681.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":1011,
+    "current Weight":496,
+    "Time":"09:44",
+    "Open":25682.4,
+    "High":25693.5,
+    "Low":25677.9,
+    "Close":25690.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":992,
+    "current Weight":397,
+    "Time":"09:45",
+    "Open":25693.2,
+    "High":25694.7,
+    "Low":25671.9,
+    "Close":25676.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":980,
+    "current Weight":608,
+    "Time":"09:46",
+    "Open":25675.3,
+    "High":25690.7,
+    "Low":25658.7,
+    "Close":25676.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":964,
+    "current Weight":463,
+    "Time":"09:47",
+    "Open":25678.4,
+    "High":25678.4,
+    "Low":25653.0,
+    "Close":25659.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":947,
+    "current Weight":381,
+    "Time":"09:48",
+    "Open":25658.0,
+    "High":25663.0,
+    "Low":25649.7,
+    "Close":25662.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":932,
+    "current Weight":438,
+    "Time":"09:49",
+    "Open":25662.3,
+    "High":25664.2,
+    "Low":25647.0,
+    "Close":25660.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":917,
+    "current Weight":383,
+    "Time":"09:50",
+    "Open":25661.9,
+    "High":25666.7,
+    "Low":25638.8,
+    "Close":25648.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":902,
+    "current Weight":354,
+    "Time":"09:51",
+    "Open":25648.0,
+    "High":25678.2,
+    "Low":25643.2,
+    "Close":25667.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":894,
+    "current Weight":607,
+    "Time":"09:52",
+    "Open":25666.4,
+    "High":25686.5,
+    "Low":25657.1,
+    "Close":25667.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":879,
+    "current Weight":304,
+    "Time":"09:53",
+    "Open":25669.0,
+    "High":25687.5,
+    "Low":25668.8,
+    "Close":25684.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":874,
+    "current Weight":691,
+    "Time":"09:54",
+    "Open":25685.3,
+    "High":25701.9,
+    "Low":25659.6,
+    "Close":25663.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":861,
+    "current Weight":347,
+    "Time":"09:55",
+    "Open":25662.7,
+    "High":25672.3,
+    "Low":25651.0,
+    "Close":25652.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":847,
+    "current Weight":263,
+    "Time":"09:56",
+    "Open":25652.0,
+    "High":25669.4,
+    "Low":25651.3,
+    "Close":25663.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":835,
+    "current Weight":347,
+    "Time":"09:57",
+    "Open":25666.4,
+    "High":25682.9,
+    "Low":25661.4,
+    "Close":25682.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":824,
+    "current Weight":344,
+    "Time":"09:58",
+    "Open":25682.2,
+    "High":25683.8,
+    "Low":25652.1,
+    "Close":25652.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":814,
+    "current Weight":354,
+    "Time":"09:59",
+    "Open":25653.7,
+    "High":25654.0,
+    "Low":25632.7,
+    "Close":25642.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":808,
+    "current Weight":540,
+    "Time":"10:00",
+    "Open":25642.0,
+    "High":25646.7,
+    "Low":25619.7,
+    "Close":25624.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":802,
+    "current Weight":509,
+    "Time":"10:01",
+    "Open":25627.2,
+    "High":25631.5,
+    "Low":25610.7,
+    "Close":25616.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":797,
+    "current Weight":583,
+    "Time":"10:02",
+    "Open":25615.5,
+    "High":25648.1,
+    "Low":25615.2,
+    "Close":25647.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":790,
+    "current Weight":476,
+    "Time":"10:03",
+    "Open":25648.0,
+    "High":25656.0,
+    "Low":25644.8,
+    "Close":25645.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":785,
+    "current Weight":503,
+    "Time":"10:04",
+    "Open":25646.9,
+    "High":25649.8,
+    "Low":25633.4,
+    "Close":25634.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":777,
+    "current Weight":393,
+    "Time":"10:05",
+    "Open":25634.4,
+    "High":25652.4,
+    "Low":25632.0,
+    "Close":25651.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":775,
+    "current Weight":658,
+    "Time":"10:06",
+    "Open":25653.7,
+    "High":25653.7,
+    "Low":25621.3,
+    "Close":25622.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":770,
+    "current Weight":549,
+    "Time":"10:07",
+    "Open":25623.8,
+    "High":25624.8,
+    "Low":25609.5,
+    "Close":25621.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":763,
+    "current Weight":377,
+    "Time":"10:08",
+    "Open":25622.3,
+    "High":25625.5,
+    "Low":25613.9,
+    "Close":25624.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":757,
+    "current Weight":417,
+    "Time":"10:09",
+    "Open":25623.8,
+    "High":25631.5,
+    "Low":25615.6,
+    "Close":25626.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":750,
+    "current Weight":365,
+    "Time":"10:10",
+    "Open":25628.2,
+    "High":25628.3,
+    "Low":25607.3,
+    "Close":25611.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":744,
+    "current Weight":422,
+    "Time":"10:11",
+    "Open":25612.8,
+    "High":25612.8,
+    "Low":25593.2,
+    "Close":25593.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":742,
+    "current Weight":596,
+    "Time":"10:12",
+    "Open":25594.2,
+    "High":25598.0,
+    "Low":25582.5,
+    "Close":25593.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":736,
+    "current Weight":401,
+    "Time":"10:13",
+    "Open":25593.2,
+    "High":25610.0,
+    "Low":25587.2,
+    "Close":25607.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":732,
+    "current Weight":505,
+    "Time":"10:14",
+    "Open":25607.5,
+    "High":25614.2,
+    "Low":25601.3,
+    "Close":25609.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":726,
+    "current Weight":377,
+    "Time":"10:15",
+    "Open":25611.0,
+    "High":25630.2,
+    "Low":25606.8,
+    "Close":25629.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":723,
+    "current Weight":528,
+    "Time":"10:16",
+    "Open":25630.8,
+    "High":25642.5,
+    "Low":25624.5,
+    "Close":25627.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":718,
+    "current Weight":383,
+    "Time":"10:17",
+    "Open":25628.6,
+    "High":25628.6,
+    "Low":25610.6,
+    "Close":25622.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":711,
+    "current Weight":292,
+    "Time":"10:18",
+    "Open":25622.8,
+    "High":25629.9,
+    "Low":25613.8,
+    "Close":25629.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":705,
+    "current Weight":353,
+    "Time":"10:19",
+    "Open":25630.3,
+    "High":25635.2,
+    "Low":25618.4,
+    "Close":25618.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":700,
+    "current Weight":330,
+    "Time":"10:20",
+    "Open":25619.3,
+    "High":25620.6,
+    "Low":25595.0,
+    "Close":25595.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":697,
+    "current Weight":509,
+    "Time":"10:21",
+    "Open":25596.3,
+    "High":25602.5,
+    "Low":25581.5,
+    "Close":25582.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":694,
+    "current Weight":467,
+    "Time":"10:22",
+    "Open":25581.8,
+    "High":25597.5,
+    "Low":25581.3,
+    "Close":25595.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":688,
+    "current Weight":317,
+    "Time":"10:23",
+    "Open":25597.0,
+    "High":25601.3,
+    "Low":25592.5,
+    "Close":25597.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":683,
+    "current Weight":342,
+    "Time":"10:24",
+    "Open":25598.0,
+    "High":25616.2,
+    "Low":25595.2,
+    "Close":25606.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":679,
+    "current Weight":356,
+    "Time":"10:25",
+    "Open":25607.5,
+    "High":25610.0,
+    "Low":25596.5,
+    "Close":25602.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":675,
+    "current Weight":430,
+    "Time":"10:26",
+    "Open":25604.3,
+    "High":25616.0,
+    "Low":25599.8,
+    "Close":25616.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":669,
+    "current Weight":239,
+    "Time":"10:27",
+    "Open":25615.7,
+    "High":25622.0,
+    "Low":25607.5,
+    "Close":25609.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":663,
+    "current Weight":234,
+    "Time":"10:28",
+    "Open":25611.2,
+    "High":25619.5,
+    "Low":25605.5,
+    "Close":25619.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":658,
+    "current Weight":294,
+    "Time":"10:29",
+    "Open":25620.9,
+    "High":25626.0,
+    "Low":25610.8,
+    "Close":25613.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":652,
+    "current Weight":205,
+    "Time":"10:30",
+    "Open":25614.9,
+    "High":25627.0,
+    "Low":25613.0,
+    "Close":25625.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":647,
+    "current Weight":273,
+    "Time":"10:31",
+    "Open":25626.6,
+    "High":25628.3,
+    "Low":25612.7,
+    "Close":25614.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":641,
+    "current Weight":181,
+    "Time":"10:32",
+    "Open":25616.1,
+    "High":25620.6,
+    "Low":25612.5,
+    "Close":25612.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":638,
+    "current Weight":376,
+    "Time":"10:33",
+    "Open":25614.3,
+    "High":25614.3,
+    "Low":25599.6,
+    "Close":25602.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":633,
+    "current Weight":240,
+    "Time":"10:34",
+    "Open":25604.5,
+    "High":25610.7,
+    "Low":25597.8,
+    "Close":25610.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":628,
+    "current Weight":201,
+    "Time":"10:35",
+    "Open":25612.2,
+    "High":25612.3,
+    "Low":25601.0,
+    "Close":25604.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":626,
+    "current Weight":500,
+    "Time":"10:36",
+    "Open":25606.5,
+    "High":25608.3,
+    "Low":25592.7,
+    "Close":25596.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":626,
+    "current Weight":651,
+    "Time":"10:37",
+    "Open":25597.6,
+    "High":25599.5,
+    "Low":25580.3,
+    "Close":25586.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":623,
+    "current Weight":308,
+    "Time":"10:38",
+    "Open":25587.2,
+    "High":25596.8,
+    "Low":25577.5,
+    "Close":25593.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":619,
+    "current Weight":323,
+    "Time":"10:39",
+    "Open":25595.6,
+    "High":25607.5,
+    "Low":25594.3,
+    "Close":25605.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":616,
+    "current Weight":327,
+    "Time":"10:40",
+    "Open":25604.7,
+    "High":25606.7,
+    "Low":25592.0,
+    "Close":25594.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":612,
+    "current Weight":264,
+    "Time":"10:41",
+    "Open":25595.7,
+    "High":25607.0,
+    "Low":25594.1,
+    "Close":25605.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":609,
+    "current Weight":414,
+    "Time":"10:42",
+    "Open":25607.4,
+    "High":25613.8,
+    "Low":25603.8,
+    "Close":25605.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":606,
+    "current Weight":310,
+    "Time":"10:43",
+    "Open":25607.2,
+    "High":25608.2,
+    "Low":25599.1,
+    "Close":25603.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":603,
+    "current Weight":363,
+    "Time":"10:44",
+    "Open":25604.3,
+    "High":25605.3,
+    "Low":25590.3,
+    "Close":25592.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":602,
+    "current Weight":516,
+    "Time":"10:45",
+    "Open":25591.8,
+    "High":25593.5,
+    "Low":25576.3,
+    "Close":25582.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":599,
+    "current Weight":316,
+    "Time":"10:46",
+    "Open":25584.0,
+    "High":25586.7,
+    "Low":25577.8,
+    "Close":25583.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":595,
+    "current Weight":199,
+    "Time":"10:47",
+    "Open":25585.0,
+    "High":25591.0,
+    "Low":25581.7,
+    "Close":25588.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":591,
+    "current Weight":188,
+    "Time":"10:48",
+    "Open":25590.5,
+    "High":25594.0,
+    "Low":25586.3,
+    "Close":25592.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":587,
+    "current Weight":249,
+    "Time":"10:49",
+    "Open":25591.6,
+    "High":25594.2,
+    "Low":25584.2,
+    "Close":25589.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":584,
+    "current Weight":313,
+    "Time":"10:50",
+    "Open":25591.6,
+    "High":25601.5,
+    "Low":25588.4,
+    "Close":25590.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":584,
+    "current Weight":526,
+    "Time":"10:51",
+    "Open":25590.7,
+    "High":25591.5,
+    "Low":25555.1,
+    "Close":25559.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":582,
+    "current Weight":423,
+    "Time":"10:52",
+    "Open":25559.6,
+    "High":25563.2,
+    "Low":25549.2,
+    "Close":25559.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":580,
+    "current Weight":386,
+    "Time":"10:53",
+    "Open":25562.5,
+    "High":25582.5,
+    "Low":25561.8,
+    "Close":25574.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":577,
+    "current Weight":231,
+    "Time":"10:54",
+    "Open":25575.1,
+    "High":25575.2,
+    "Low":25565.0,
+    "Close":25571.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":573,
+    "current Weight":248,
+    "Time":"10:55",
+    "Open":25570.2,
+    "High":25573.3,
+    "Low":25566.5,
+    "Close":25572.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":571,
+    "current Weight":322,
+    "Time":"10:56",
+    "Open":25573.9,
+    "High":25576.5,
+    "Low":25564.6,
+    "Close":25565.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":568,
+    "current Weight":285,
+    "Time":"10:57",
+    "Open":25567.2,
+    "High":25568.7,
+    "Low":25558.8,
+    "Close":25568.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":566,
+    "current Weight":386,
+    "Time":"10:58",
+    "Open":25569.8,
+    "High":25577.5,
+    "Low":25564.3,
+    "Close":25565.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":563,
+    "current Weight":191,
+    "Time":"10:59",
+    "Open":25565.9,
+    "High":25569.0,
+    "Low":25556.2,
+    "Close":25557.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":560,
+    "current Weight":227,
+    "Time":"11:00",
+    "Open":25558.5,
+    "High":25559.8,
+    "Low":25551.4,
+    "Close":25557.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":558,
+    "current Weight":380,
+    "Time":"11:01",
+    "Open":25557.5,
+    "High":25558.0,
+    "Low":25546.7,
+    "Close":25553.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":558,
+    "current Weight":519,
+    "Time":"11:02",
+    "Open":25554.4,
+    "High":25560.0,
+    "Low":25541.2,
+    "Close":25543.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":563,
+    "current Weight":1116,
+    "Time":"11:03",
+    "Open":25542.8,
+    "High":25545.0,
+    "Low":25528.8,
+    "Close":25530.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":565,
+    "current Weight":865,
+    "Time":"11:04",
+    "Open":25531.3,
+    "High":25531.5,
+    "Low":25513.6,
+    "Close":25520.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":564,
+    "current Weight":400,
+    "Time":"11:05",
+    "Open":25521.8,
+    "High":25538.7,
+    "Low":25520.0,
+    "Close":25538.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":561,
+    "current Weight":287,
+    "Time":"11:06",
+    "Open":25538.2,
+    "High":25548.2,
+    "Low":25533.5,
+    "Close":25547.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":559,
+    "current Weight":262,
+    "Time":"11:07",
+    "Open":25547.5,
+    "High":25566.9,
+    "Low":25547.5,
+    "Close":25559.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":558,
+    "current Weight":492,
+    "Time":"11:08",
+    "Open":25561.8,
+    "High":25604.4,
+    "Low":25560.8,
+    "Close":25594.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":556,
+    "current Weight":267,
+    "Time":"11:09",
+    "Open":25595.2,
+    "High":25596.8,
+    "Low":25567.0,
+    "Close":25571.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":553,
+    "current Weight":198,
+    "Time":"11:10",
+    "Open":25572.8,
+    "High":25573.0,
+    "Low":25560.9,
+    "Close":25570.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":550,
+    "current Weight":237,
+    "Time":"11:11",
+    "Open":25570.3,
+    "High":25579.9,
+    "Low":25570.3,
+    "Close":25577.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":547,
+    "current Weight":248,
+    "Time":"11:12",
+    "Open":25577.9,
+    "High":25584.7,
+    "Low":25569.0,
+    "Close":25583.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":547,
+    "current Weight":500,
+    "Time":"11:13",
+    "Open":25584.1,
+    "High":25596.0,
+    "Low":25580.7,
+    "Close":25595.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":549,
+    "current Weight":767,
+    "Time":"11:14",
+    "Open":25596.7,
+    "High":25609.1,
+    "Low":25589.2,
+    "Close":25599.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":551,
+    "current Weight":759,
+    "Time":"11:15",
+    "Open":25600.7,
+    "High":25627.5,
+    "Low":25599.7,
+    "Close":25626.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":553,
+    "current Weight":832,
+    "Time":"11:16",
+    "Open":25626.8,
+    "High":25647.7,
+    "Low":25626.4,
+    "Close":25644.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":552,
+    "current Weight":406,
+    "Time":"11:17",
+    "Open":25647.4,
+    "High":25664.3,
+    "Low":25636.0,
+    "Close":25645.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":551,
+    "current Weight":497,
+    "Time":"11:18",
+    "Open":25645.5,
+    "High":25646.9,
+    "Low":25602.8,
+    "Close":25606.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":549,
+    "current Weight":279,
+    "Time":"11:19",
+    "Open":25605.8,
+    "High":25614.3,
+    "Low":25592.5,
+    "Close":25593.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":547,
+    "current Weight":252,
+    "Time":"11:20",
+    "Open":25595.8,
+    "High":25602.3,
+    "Low":25588.8,
+    "Close":25592.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":546,
+    "current Weight":409,
+    "Time":"11:21",
+    "Open":25592.8,
+    "High":25603.6,
+    "Low":25574.0,
+    "Close":25599.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":543,
+    "current Weight":242,
+    "Time":"11:22",
+    "Open":25602.0,
+    "High":25614.3,
+    "Low":25599.7,
+    "Close":25606.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":541,
+    "current Weight":210,
+    "Time":"11:23",
+    "Open":25605.7,
+    "High":25613.1,
+    "Low":25601.7,
+    "Close":25606.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":538,
+    "current Weight":259,
+    "Time":"11:24",
+    "Open":25606.8,
+    "High":25620.2,
+    "Low":25600.0,
+    "Close":25619.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":536,
+    "current Weight":205,
+    "Time":"11:25",
+    "Open":25620.8,
+    "High":25622.6,
+    "Low":25615.0,
+    "Close":25617.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":533,
+    "current Weight":175,
+    "Time":"11:26",
+    "Open":25617.5,
+    "High":25619.1,
+    "Low":25613.1,
+    "Close":25615.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":531,
+    "current Weight":247,
+    "Time":"11:27",
+    "Open":25615.0,
+    "High":25633.0,
+    "Low":25613.6,
+    "Close":25631.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":529,
+    "current Weight":217,
+    "Time":"11:28",
+    "Open":25631.7,
+    "High":25635.3,
+    "Low":25617.9,
+    "Close":25617.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":526,
+    "current Weight":199,
+    "Time":"11:29",
+    "Open":25619.2,
+    "High":25621.6,
+    "Low":25613.8,
+    "Close":25615.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":524,
+    "current Weight":185,
+    "Time":"11:30",
+    "Open":25617.0,
+    "High":25620.9,
+    "Low":25614.6,
+    "Close":25618.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":521,
+    "current Weight":212,
+    "Time":"11:31",
+    "Open":25617.8,
+    "High":25621.7,
+    "Low":25610.0,
+    "Close":25613.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":520,
+    "current Weight":272,
+    "Time":"11:32",
+    "Open":25613.5,
+    "High":25614.9,
+    "Low":25604.0,
+    "Close":25604.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":518,
+    "current Weight":301,
+    "Time":"11:33",
+    "Open":25606.1,
+    "High":25623.5,
+    "Low":25605.5,
+    "Close":25623.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":516,
+    "current Weight":230,
+    "Time":"11:34",
+    "Open":25623.2,
+    "High":25626.1,
+    "Low":25618.3,
+    "Close":25621.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":516,
+    "current Weight":509,
+    "Time":"11:35",
+    "Open":25621.7,
+    "High":25621.8,
+    "Low":25601.8,
+    "Close":25602.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":514,
+    "current Weight":308,
+    "Time":"11:36",
+    "Open":25602.8,
+    "High":25604.8,
+    "Low":25594.0,
+    "Close":25595.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":513,
+    "current Weight":284,
+    "Time":"11:37",
+    "Open":25596.9,
+    "High":25598.6,
+    "Low":25589.6,
+    "Close":25595.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":511,
+    "current Weight":235,
+    "Time":"11:38",
+    "Open":25596.7,
+    "High":25597.3,
+    "Low":25583.7,
+    "Close":25584.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":510,
+    "current Weight":339,
+    "Time":"11:39",
+    "Open":25585.4,
+    "High":25585.9,
+    "Low":25571.8,
+    "Close":25572.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":508,
+    "current Weight":318,
+    "Time":"11:40",
+    "Open":25572.8,
+    "High":25575.0,
+    "Low":25555.4,
+    "Close":25563.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":507,
+    "current Weight":302,
+    "Time":"11:41",
+    "Open":25564.5,
+    "High":25565.8,
+    "Low":25546.7,
+    "Close":25556.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":505,
+    "current Weight":244,
+    "Time":"11:42",
+    "Open":25556.1,
+    "High":25560.7,
+    "Low":25548.6,
+    "Close":25560.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":504,
+    "current Weight":247,
+    "Time":"11:43",
+    "Open":25561.7,
+    "High":25569.7,
+    "Low":25553.6,
+    "Close":25565.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":501,
+    "current Weight":183,
+    "Time":"11:44",
+    "Open":25566.5,
+    "High":25572.8,
+    "Low":25559.7,
+    "Close":25559.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":499,
+    "current Weight":163,
+    "Time":"11:45",
+    "Open":25561.0,
+    "High":25566.2,
+    "Low":25557.3,
+    "Close":25561.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":497,
+    "current Weight":244,
+    "Time":"11:46",
+    "Open":25562.4,
+    "High":25564.2,
+    "Low":25548.7,
+    "Close":25551.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":496,
+    "current Weight":204,
+    "Time":"11:47",
+    "Open":25551.8,
+    "High":25553.2,
+    "Low":25543.0,
+    "Close":25544.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":494,
+    "current Weight":243,
+    "Time":"11:48",
+    "Open":25548.0,
+    "High":25548.6,
+    "Low":25536.1,
+    "Close":25540.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":492,
+    "current Weight":187,
+    "Time":"11:49",
+    "Open":25540.1,
+    "High":25545.7,
+    "Low":25540.1,
+    "Close":25544.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":490,
+    "current Weight":213,
+    "Time":"11:50",
+    "Open":25545.6,
+    "High":25551.5,
+    "Low":25544.7,
+    "Close":25545.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":489,
+    "current Weight":244,
+    "Time":"11:51",
+    "Open":25545.7,
+    "High":25548.0,
+    "Low":25540.0,
+    "Close":25540.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":488,
+    "current Weight":346,
+    "Time":"11:52",
+    "Open":25541.8,
+    "High":25541.8,
+    "Low":25524.3,
+    "Close":25525.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":487,
+    "current Weight":368,
+    "Time":"11:53",
+    "Open":25526.5,
+    "High":25528.3,
+    "Low":25517.7,
+    "Close":25528.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":486,
+    "current Weight":285,
+    "Time":"11:54",
+    "Open":25529.3,
+    "High":25532.2,
+    "Low":25522.3,
+    "Close":25523.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":484,
+    "current Weight":201,
+    "Time":"11:55",
+    "Open":25522.9,
+    "High":25527.5,
+    "Low":25521.1,
+    "Close":25525.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":482,
+    "current Weight":186,
+    "Time":"11:56",
+    "Open":25527.1,
+    "High":25533.0,
+    "Low":25524.9,
+    "Close":25533.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":482,
+    "current Weight":401,
+    "Time":"11:57",
+    "Open":25533.8,
+    "High":25535.2,
+    "Low":25523.4,
+    "Close":25524.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":480,
+    "current Weight":291,
+    "Time":"11:58",
+    "Open":25525.8,
+    "High":25526.5,
+    "Low":25514.2,
+    "Close":25519.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":479,
+    "current Weight":273,
+    "Time":"11:59",
+    "Open":25521.2,
+    "High":25521.7,
+    "Low":25510.1,
+    "Close":25513.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":478,
+    "current Weight":259,
+    "Time":"12:00",
+    "Open":25515.2,
+    "High":25515.5,
+    "Low":25505.3,
+    "Close":25509.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":476,
+    "current Weight":233,
+    "Time":"12:01",
+    "Open":25510.0,
+    "High":25515.0,
+    "Low":25509.3,
+    "Close":25509.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":475,
+    "current Weight":173,
+    "Time":"12:02",
+    "Open":25509.0,
+    "High":25510.7,
+    "Low":25503.7,
+    "Close":25505.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":473,
+    "current Weight":186,
+    "Time":"12:03",
+    "Open":25507.5,
+    "High":25514.1,
+    "Low":25505.7,
+    "Close":25513.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":471,
+    "current Weight":217,
+    "Time":"12:04",
+    "Open":25515.6,
+    "High":25520.7,
+    "Low":25512.5,
+    "Close":25512.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":470,
+    "current Weight":256,
+    "Time":"12:05",
+    "Open":25512.5,
+    "High":25514.8,
+    "Low":25494.8,
+    "Close":25495.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":468,
+    "current Weight":189,
+    "Time":"12:06",
+    "Open":25499.2,
+    "High":25499.7,
+    "Low":25491.3,
+    "Close":25498.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":467,
+    "current Weight":172,
+    "Time":"12:07",
+    "Open":25498.8,
+    "High":25511.8,
+    "Low":25498.8,
+    "Close":25510.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":465,
+    "current Weight":189,
+    "Time":"12:08",
+    "Open":25512.0,
+    "High":25525.0,
+    "Low":25510.7,
+    "Close":25524.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":464,
+    "current Weight":201,
+    "Time":"12:09",
+    "Open":25524.8,
+    "High":25525.2,
+    "Low":25514.0,
+    "Close":25519.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":462,
+    "current Weight":205,
+    "Time":"12:10",
+    "Open":25519.9,
+    "High":25531.0,
+    "Low":25518.7,
+    "Close":25529.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":461,
+    "current Weight":185,
+    "Time":"12:11",
+    "Open":25530.1,
+    "High":25534.3,
+    "Low":25528.5,
+    "Close":25532.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":459,
+    "current Weight":260,
+    "Time":"12:12",
+    "Open":25532.3,
+    "High":25543.0,
+    "Low":25532.3,
+    "Close":25535.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":458,
+    "current Weight":166,
+    "Time":"12:13",
+    "Open":25535.8,
+    "High":25539.8,
+    "Low":25534.3,
+    "Close":25536.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":457,
+    "current Weight":246,
+    "Time":"12:14",
+    "Open":25536.7,
+    "High":25540.2,
+    "Low":25530.7,
+    "Close":25530.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":455,
+    "current Weight":151,
+    "Time":"12:15",
+    "Open":25533.6,
+    "High":25533.6,
+    "Low":25527.0,
+    "Close":25528.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":453,
+    "current Weight":139,
+    "Time":"12:16",
+    "Open":25529.4,
+    "High":25532.5,
+    "Low":25523.4,
+    "Close":25528.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":452,
+    "current Weight":213,
+    "Time":"12:17",
+    "Open":25530.3,
+    "High":25530.3,
+    "Low":25518.3,
+    "Close":25519.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":450,
+    "current Weight":142,
+    "Time":"12:18",
+    "Open":25521.0,
+    "High":25521.5,
+    "Low":25512.0,
+    "Close":25520.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":449,
+    "current Weight":140,
+    "Time":"12:19",
+    "Open":25522.0,
+    "High":25523.4,
+    "Low":25515.7,
+    "Close":25519.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":447,
+    "current Weight":176,
+    "Time":"12:20",
+    "Open":25520.8,
+    "High":25521.1,
+    "Low":25512.2,
+    "Close":25514.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":446,
+    "current Weight":251,
+    "Time":"12:21",
+    "Open":25514.8,
+    "High":25525.0,
+    "Low":25513.4,
+    "Close":25523.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":445,
+    "current Weight":230,
+    "Time":"12:22",
+    "Open":25525.8,
+    "High":25527.0,
+    "Low":25510.5,
+    "Close":25511.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":443,
+    "current Weight":176,
+    "Time":"12:23",
+    "Open":25512.8,
+    "High":25515.8,
+    "Low":25507.6,
+    "Close":25512.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":442,
+    "current Weight":154,
+    "Time":"12:24",
+    "Open":25512.6,
+    "High":25514.0,
+    "Low":25504.2,
+    "Close":25510.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":441,
+    "current Weight":337,
+    "Time":"12:25",
+    "Open":25511.0,
+    "High":25513.6,
+    "Low":25507.0,
+    "Close":25510.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":440,
+    "current Weight":179,
+    "Time":"12:26",
+    "Open":25510.0,
+    "High":25517.8,
+    "Low":25509.3,
+    "Close":25516.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":439,
+    "current Weight":188,
+    "Time":"12:27",
+    "Open":25518.5,
+    "High":25521.2,
+    "Low":25514.5,
+    "Close":25516.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":437,
+    "current Weight":155,
+    "Time":"12:28",
+    "Open":25517.8,
+    "High":25520.2,
+    "Low":25508.0,
+    "Close":25512.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":436,
+    "current Weight":179,
+    "Time":"12:29",
+    "Open":25512.8,
+    "High":25513.2,
+    "Low":25501.8,
+    "Close":25503.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":434,
+    "current Weight":130,
+    "Time":"12:30",
+    "Open":25504.5,
+    "High":25507.5,
+    "Low":25501.8,
+    "Close":25506.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":433,
+    "current Weight":132,
+    "Time":"12:31",
+    "Open":25508.3,
+    "High":25513.2,
+    "Low":25507.5,
+    "Close":25510.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":431,
+    "current Weight":155,
+    "Time":"12:32",
+    "Open":25511.6,
+    "High":25513.5,
+    "Low":25509.3,
+    "Close":25510.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":430,
+    "current Weight":245,
+    "Time":"12:33",
+    "Open":25512.0,
+    "High":25521.2,
+    "Low":25511.3,
+    "Close":25521.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":429,
+    "current Weight":190,
+    "Time":"12:34",
+    "Open":25521.3,
+    "High":25523.6,
+    "Low":25514.8,
+    "Close":25514.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":428,
+    "current Weight":169,
+    "Time":"12:35",
+    "Open":25517.5,
+    "High":25526.7,
+    "Low":25517.2,
+    "Close":25524.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":428,
+    "current Weight":495,
+    "Time":"12:36",
+    "Open":25523.5,
+    "High":25524.8,
+    "Low":25501.8,
+    "Close":25506.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":429,
+    "current Weight":491,
+    "Time":"12:37",
+    "Open":25507.2,
+    "High":25510.4,
+    "Low":25498.2,
+    "Close":25500.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":428,
+    "current Weight":359,
+    "Time":"12:38",
+    "Open":25500.6,
+    "High":25505.5,
+    "Low":25497.9,
+    "Close":25503.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":427,
+    "current Weight":211,
+    "Time":"12:39",
+    "Open":25505.5,
+    "High":25510.2,
+    "Low":25502.4,
+    "Close":25509.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":431,
+    "current Weight":1157,
+    "Time":"12:40",
+    "Open":25511.0,
+    "High":25514.5,
+    "Low":25501.2,
+    "Close":25502.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":430,
+    "current Weight":202,
+    "Time":"12:41",
+    "Open":25504.3,
+    "High":25504.6,
+    "Low":25485.3,
+    "Close":25488.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":428,
+    "current Weight":163,
+    "Time":"12:42",
+    "Open":25489.6,
+    "High":25491.2,
+    "Low":25481.2,
+    "Close":25486.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":427,
+    "current Weight":224,
+    "Time":"12:43",
+    "Open":25488.5,
+    "High":25489.0,
+    "Low":25483.4,
+    "Close":25488.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":427,
+    "current Weight":301,
+    "Time":"12:44",
+    "Open":25489.7,
+    "High":25506.2,
+    "Low":25488.8,
+    "Close":25506.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":426,
+    "current Weight":283,
+    "Time":"12:45",
+    "Open":25507.5,
+    "High":25516.5,
+    "Low":25504.9,
+    "Close":25513.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":425,
+    "current Weight":152,
+    "Time":"12:46",
+    "Open":25513.7,
+    "High":25515.5,
+    "Low":25507.7,
+    "Close":25508.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":424,
+    "current Weight":201,
+    "Time":"12:47",
+    "Open":25509.2,
+    "High":25510.0,
+    "Low":25492.3,
+    "Close":25493.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":423,
+    "current Weight":261,
+    "Time":"12:48",
+    "Open":25493.5,
+    "High":25495.2,
+    "Low":25484.8,
+    "Close":25485.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":423,
+    "current Weight":376,
+    "Time":"12:49",
+    "Open":25487.2,
+    "High":25498.7,
+    "Low":25485.8,
+    "Close":25495.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":422,
+    "current Weight":299,
+    "Time":"12:50",
+    "Open":25497.4,
+    "High":25501.4,
+    "Low":25489.8,
+    "Close":25490.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":421,
+    "current Weight":211,
+    "Time":"12:51",
+    "Open":25492.5,
+    "High":25495.6,
+    "Low":25488.3,
+    "Close":25493.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":420,
+    "current Weight":194,
+    "Time":"12:52",
+    "Open":25494.0,
+    "High":25494.1,
+    "Low":25484.8,
+    "Close":25488.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":419,
+    "current Weight":210,
+    "Time":"12:53",
+    "Open":25489.7,
+    "High":25491.9,
+    "Low":25485.5,
+    "Close":25485.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":418,
+    "current Weight":208,
+    "Time":"12:54",
+    "Open":25487.8,
+    "High":25488.2,
+    "Low":25478.0,
+    "Close":25478.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":418,
+    "current Weight":305,
+    "Time":"12:55",
+    "Open":25479.2,
+    "High":25479.8,
+    "Low":25467.5,
+    "Close":25472.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":417,
+    "current Weight":207,
+    "Time":"12:56",
+    "Open":25474.5,
+    "High":25487.7,
+    "Low":25473.0,
+    "Close":25485.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":416,
+    "current Weight":202,
+    "Time":"12:57",
+    "Open":25486.8,
+    "High":25486.8,
+    "Low":25479.6,
+    "Close":25483.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":415,
+    "current Weight":236,
+    "Time":"12:58",
+    "Open":25485.0,
+    "High":25485.0,
+    "Low":25477.8,
+    "Close":25480.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":414,
+    "current Weight":213,
+    "Time":"12:59",
+    "Open":25483.2,
+    "High":25489.2,
+    "Low":25481.0,
+    "Close":25487.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":414,
+    "current Weight":294,
+    "Time":"13:00",
+    "Open":25488.3,
+    "High":25488.8,
+    "Low":25477.7,
+    "Close":25479.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":413,
+    "current Weight":210,
+    "Time":"13:01",
+    "Open":25481.2,
+    "High":25483.0,
+    "Low":25474.7,
+    "Close":25475.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":412,
+    "current Weight":203,
+    "Time":"13:02",
+    "Open":25478.2,
+    "High":25479.5,
+    "Low":25470.8,
+    "Close":25473.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":411,
+    "current Weight":217,
+    "Time":"13:03",
+    "Open":25473.5,
+    "High":25474.5,
+    "Low":25468.6,
+    "Close":25472.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":410,
+    "current Weight":167,
+    "Time":"13:04",
+    "Open":25472.8,
+    "High":25476.2,
+    "Low":25470.7,
+    "Close":25474.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":413,
+    "current Weight":1112,
+    "Time":"13:05",
+    "Open":25475.8,
+    "High":25480.8,
+    "Low":25468.5,
+    "Close":25468.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":412,
+    "current Weight":264,
+    "Time":"13:06",
+    "Open":25470.5,
+    "High":25479.8,
+    "Low":25468.3,
+    "Close":25479.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":411,
+    "current Weight":201,
+    "Time":"13:07",
+    "Open":25480.5,
+    "High":25480.5,
+    "Low":25469.2,
+    "Close":25470.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":410,
+    "current Weight":151,
+    "Time":"13:08",
+    "Open":25471.8,
+    "High":25472.8,
+    "Low":25466.2,
+    "Close":25467.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":409,
+    "current Weight":151,
+    "Time":"13:09",
+    "Open":25468.3,
+    "High":25470.2,
+    "Low":25464.8,
+    "Close":25469.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":408,
+    "current Weight":242,
+    "Time":"13:10",
+    "Open":25470.7,
+    "High":25470.8,
+    "Low":25459.1,
+    "Close":25459.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":407,
+    "current Weight":155,
+    "Time":"13:11",
+    "Open":25463.3,
+    "High":25468.0,
+    "Low":25458.2,
+    "Close":25465.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":406,
+    "current Weight":184,
+    "Time":"13:12",
+    "Open":25467.0,
+    "High":25471.2,
+    "Low":25462.0,
+    "Close":25469.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":406,
+    "current Weight":275,
+    "Time":"13:13",
+    "Open":25470.5,
+    "High":25471.9,
+    "Low":25462.7,
+    "Close":25466.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":405,
+    "current Weight":147,
+    "Time":"13:14",
+    "Open":25467.8,
+    "High":25468.0,
+    "Low":25460.0,
+    "Close":25463.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":404,
+    "current Weight":250,
+    "Time":"13:15",
+    "Open":25465.5,
+    "High":25466.8,
+    "Low":25456.2,
+    "Close":25458.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":403,
+    "current Weight":220,
+    "Time":"13:16",
+    "Open":25460.5,
+    "High":25460.8,
+    "Low":25451.1,
+    "Close":25458.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":402,
+    "current Weight":166,
+    "Time":"13:17",
+    "Open":25459.2,
+    "High":25460.0,
+    "Low":25452.0,
+    "Close":25454.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":402,
+    "current Weight":209,
+    "Time":"13:18",
+    "Open":25455.8,
+    "High":25456.7,
+    "Low":25450.1,
+    "Close":25453.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":401,
+    "current Weight":187,
+    "Time":"13:19",
+    "Open":25454.7,
+    "High":25454.8,
+    "Low":25447.8,
+    "Close":25453.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":400,
+    "current Weight":245,
+    "Time":"13:20",
+    "Open":25455.5,
+    "High":25457.6,
+    "Low":25449.0,
+    "Close":25457.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":400,
+    "current Weight":277,
+    "Time":"13:21",
+    "Open":25459.1,
+    "High":25463.3,
+    "Low":25455.5,
+    "Close":25456.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":399,
+    "current Weight":206,
+    "Time":"13:22",
+    "Open":25457.9,
+    "High":25458.2,
+    "Low":25452.8,
+    "Close":25454.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":399,
+    "current Weight":321,
+    "Time":"13:23",
+    "Open":25455.8,
+    "High":25456.7,
+    "Low":25443.1,
+    "Close":25443.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":398,
+    "current Weight":309,
+    "Time":"13:24",
+    "Open":25444.7,
+    "High":25447.3,
+    "Low":25440.9,
+    "Close":25445.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":398,
+    "current Weight":355,
+    "Time":"13:25",
+    "Open":25448.0,
+    "High":25448.3,
+    "Low":25440.5,
+    "Close":25445.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":397,
+    "current Weight":257,
+    "Time":"13:26",
+    "Open":25447.5,
+    "High":25451.0,
+    "Low":25443.9,
+    "Close":25449.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":397,
+    "current Weight":272,
+    "Time":"13:27",
+    "Open":25451.8,
+    "High":25452.1,
+    "Low":25446.2,
+    "Close":25449.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":396,
+    "current Weight":230,
+    "Time":"13:28",
+    "Open":25450.8,
+    "High":25457.7,
+    "Low":25446.5,
+    "Close":25457.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":396,
+    "current Weight":242,
+    "Time":"13:29",
+    "Open":25458.2,
+    "High":25465.6,
+    "Low":25457.0,
+    "Close":25459.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":395,
+    "current Weight":216,
+    "Time":"13:30",
+    "Open":25460.5,
+    "High":25460.5,
+    "Low":25453.6,
+    "Close":25456.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":394,
+    "current Weight":210,
+    "Time":"13:31",
+    "Open":25458.3,
+    "High":25468.2,
+    "Low":25452.8,
+    "Close":25464.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":394,
+    "current Weight":208,
+    "Time":"13:32",
+    "Open":25464.7,
+    "High":25467.9,
+    "Low":25461.0,
+    "Close":25464.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":393,
+    "current Weight":181,
+    "Time":"13:33",
+    "Open":25465.7,
+    "High":25465.7,
+    "Low":25456.0,
+    "Close":25457.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":393,
+    "current Weight":525,
+    "Time":"13:34",
+    "Open":25459.6,
+    "High":25459.6,
+    "Low":25447.0,
+    "Close":25451.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":392,
+    "current Weight":161,
+    "Time":"13:35",
+    "Open":25453.5,
+    "High":25461.2,
+    "Low":25448.3,
+    "Close":25460.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":392,
+    "current Weight":173,
+    "Time":"13:36",
+    "Open":25462.1,
+    "High":25464.2,
+    "Low":25456.0,
+    "Close":25456.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":391,
+    "current Weight":222,
+    "Time":"13:37",
+    "Open":25457.2,
+    "High":25460.8,
+    "Low":25454.8,
+    "Close":25458.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":390,
+    "current Weight":226,
+    "Time":"13:38",
+    "Open":25461.1,
+    "High":25462.5,
+    "Low":25454.9,
+    "Close":25457.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":390,
+    "current Weight":320,
+    "Time":"13:39",
+    "Open":25460.0,
+    "High":25460.2,
+    "Low":25443.2,
+    "Close":25445.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":389,
+    "current Weight":213,
+    "Time":"13:40",
+    "Open":25447.0,
+    "High":25448.2,
+    "Low":25440.3,
+    "Close":25442.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":389,
+    "current Weight":261,
+    "Time":"13:41",
+    "Open":25444.5,
+    "High":25444.5,
+    "Low":25434.6,
+    "Close":25441.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":388,
+    "current Weight":170,
+    "Time":"13:42",
+    "Open":25443.5,
+    "High":25444.5,
+    "Low":25438.9,
+    "Close":25440.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":387,
+    "current Weight":213,
+    "Time":"13:43",
+    "Open":25442.8,
+    "High":25442.8,
+    "Low":25435.7,
+    "Close":25436.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":387,
+    "current Weight":177,
+    "Time":"13:44",
+    "Open":25438.8,
+    "High":25438.8,
+    "Low":25432.5,
+    "Close":25434.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":386,
+    "current Weight":256,
+    "Time":"13:45",
+    "Open":25436.2,
+    "High":25442.3,
+    "Low":25434.1,
+    "Close":25439.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":386,
+    "current Weight":250,
+    "Time":"13:46",
+    "Open":25441.0,
+    "High":25450.2,
+    "Low":25436.8,
+    "Close":25449.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":385,
+    "current Weight":302,
+    "Time":"13:47",
+    "Open":25450.9,
+    "High":25450.9,
+    "Low":25442.2,
+    "Close":25445.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":385,
+    "current Weight":284,
+    "Time":"13:48",
+    "Open":25448.0,
+    "High":25448.2,
+    "Low":25439.8,
+    "Close":25442.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":384,
+    "current Weight":189,
+    "Time":"13:49",
+    "Open":25444.8,
+    "High":25446.8,
+    "Low":25438.9,
+    "Close":25441.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":384,
+    "current Weight":197,
+    "Time":"13:50",
+    "Open":25443.0,
+    "High":25450.7,
+    "Low":25440.0,
+    "Close":25450.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":383,
+    "current Weight":190,
+    "Time":"13:51",
+    "Open":25451.5,
+    "High":25456.8,
+    "Low":25447.0,
+    "Close":25455.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":382,
+    "current Weight":258,
+    "Time":"13:52",
+    "Open":25457.8,
+    "High":25470.2,
+    "Low":25455.0,
+    "Close":25469.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":382,
+    "current Weight":200,
+    "Time":"13:53",
+    "Open":25469.8,
+    "High":25473.7,
+    "Low":25464.7,
+    "Close":25466.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":381,
+    "current Weight":190,
+    "Time":"13:54",
+    "Open":25467.6,
+    "High":25467.6,
+    "Low":25458.5,
+    "Close":25458.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":381,
+    "current Weight":245,
+    "Time":"13:55",
+    "Open":25460.5,
+    "High":25460.5,
+    "Low":25451.2,
+    "Close":25457.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":233,
+    "Time":"13:56",
+    "Open":25459.2,
+    "High":25468.8,
+    "Low":25455.6,
+    "Close":25468.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":388,
+    "Time":"13:57",
+    "Open":25470.3,
+    "High":25473.6,
+    "Low":25466.8,
+    "Close":25469.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":355,
+    "Time":"13:58",
+    "Open":25472.3,
+    "High":25472.3,
+    "Low":25460.0,
+    "Close":25460.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":455,
+    "Time":"13:59",
+    "Open":25461.8,
+    "High":25472.1,
+    "Low":25458.9,
+    "Close":25471.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":381,
+    "current Weight":575,
+    "Time":"14:00",
+    "Open":25472.7,
+    "High":25472.8,
+    "Low":25451.6,
+    "Close":25453.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":381,
+    "current Weight":413,
+    "Time":"14:01",
+    "Open":25453.0,
+    "High":25456.0,
+    "Low":25448.5,
+    "Close":25451.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":381,
+    "current Weight":283,
+    "Time":"14:02",
+    "Open":25452.4,
+    "High":25452.4,
+    "Low":25444.8,
+    "Close":25449.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":244,
+    "Time":"14:03",
+    "Open":25449.3,
+    "High":25451.2,
+    "Low":25441.4,
+    "Close":25442.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":258,
+    "Time":"14:04",
+    "Open":25443.8,
+    "High":25443.8,
+    "Low":25429.6,
+    "Close":25431.7
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":379,
+    "current Weight":218,
+    "Time":"14:05",
+    "Open":25433.7,
+    "High":25433.7,
+    "Low":25426.5,
+    "Close":25428.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":505,
+    "Time":"14:06",
+    "Open":25429.8,
+    "High":25430.2,
+    "Low":25409.7,
+    "Close":25414.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":560,
+    "Time":"14:07",
+    "Open":25416.3,
+    "High":25418.3,
+    "Low":25401.2,
+    "Close":25413.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":322,
+    "Time":"14:08",
+    "Open":25413.7,
+    "High":25422.2,
+    "Low":25412.8,
+    "Close":25420.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":379,
+    "current Weight":199,
+    "Time":"14:09",
+    "Open":25422.1,
+    "High":25425.7,
+    "Low":25417.2,
+    "Close":25418.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":379,
+    "current Weight":179,
+    "Time":"14:10",
+    "Open":25419.3,
+    "High":25422.8,
+    "Low":25416.9,
+    "Close":25421.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":378,
+    "current Weight":224,
+    "Time":"14:11",
+    "Open":25422.3,
+    "High":25428.1,
+    "Low":25419.6,
+    "Close":25420.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":378,
+    "current Weight":164,
+    "Time":"14:12",
+    "Open":25421.3,
+    "High":25424.2,
+    "Low":25419.7,
+    "Close":25422.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":377,
+    "current Weight":239,
+    "Time":"14:13",
+    "Open":25423.6,
+    "High":25425.2,
+    "Low":25415.5,
+    "Close":25415.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":377,
+    "current Weight":323,
+    "Time":"14:14",
+    "Open":25417.3,
+    "High":25418.7,
+    "Low":25414.0,
+    "Close":25414.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":377,
+    "current Weight":433,
+    "Time":"14:15",
+    "Open":25414.2,
+    "High":25427.0,
+    "Low":25414.2,
+    "Close":25421.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":376,
+    "current Weight":166,
+    "Time":"14:16",
+    "Open":25422.4,
+    "High":25425.0,
+    "Low":25420.8,
+    "Close":25422.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":376,
+    "current Weight":256,
+    "Time":"14:17",
+    "Open":25423.9,
+    "High":25434.0,
+    "Low":25422.0,
+    "Close":25433.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":376,
+    "current Weight":274,
+    "Time":"14:18",
+    "Open":25433.7,
+    "High":25451.4,
+    "Low":25433.7,
+    "Close":25444.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":375,
+    "current Weight":220,
+    "Time":"14:19",
+    "Open":25444.6,
+    "High":25446.0,
+    "Low":25439.5,
+    "Close":25442.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":375,
+    "current Weight":290,
+    "Time":"14:20",
+    "Open":25442.2,
+    "High":25453.9,
+    "Low":25440.8,
+    "Close":25451.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":375,
+    "current Weight":275,
+    "Time":"14:21",
+    "Open":25453.8,
+    "High":25464.0,
+    "Low":25447.2,
+    "Close":25461.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":374,
+    "current Weight":284,
+    "Time":"14:22",
+    "Open":25463.2,
+    "High":25465.2,
+    "Low":25448.2,
+    "Close":25450.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":374,
+    "current Weight":183,
+    "Time":"14:23",
+    "Open":25452.5,
+    "High":25454.7,
+    "Low":25448.8,
+    "Close":25449.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":375,
+    "current Weight":842,
+    "Time":"14:24",
+    "Open":25451.0,
+    "High":25454.8,
+    "Low":25444.3,
+    "Close":25447.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":375,
+    "current Weight":248,
+    "Time":"14:25",
+    "Open":25448.2,
+    "High":25455.8,
+    "Low":25447.6,
+    "Close":25453.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":374,
+    "current Weight":251,
+    "Time":"14:26",
+    "Open":25454.4,
+    "High":25457.3,
+    "Low":25452.2,
+    "Close":25454.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":374,
+    "current Weight":204,
+    "Time":"14:27",
+    "Open":25455.8,
+    "High":25456.5,
+    "Low":25449.1,
+    "Close":25450.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":373,
+    "current Weight":249,
+    "Time":"14:28",
+    "Open":25452.8,
+    "High":25459.8,
+    "Low":25448.3,
+    "Close":25458.2
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":373,
+    "current Weight":175,
+    "Time":"14:29",
+    "Open":25459.9,
+    "High":25460.2,
+    "Low":25454.5,
+    "Close":25456.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":253,
+    "Time":"14:30",
+    "Open":25455.8,
+    "High":25458.0,
+    "Low":25451.4,
+    "Close":25454.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":373,
+    "current Weight":432,
+    "Time":"14:31",
+    "Open":25456.2,
+    "High":25465.4,
+    "Low":25455.9,
+    "Close":25461.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":329,
+    "Time":"14:32",
+    "Open":25462.9,
+    "High":25466.1,
+    "Low":25445.3,
+    "Close":25447.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":304,
+    "Time":"14:33",
+    "Open":25448.4,
+    "High":25450.2,
+    "Low":25441.7,
+    "Close":25447.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":344,
+    "Time":"14:34",
+    "Open":25448.6,
+    "High":25449.2,
+    "Low":25432.3,
+    "Close":25436.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":209,
+    "Time":"14:35",
+    "Open":25437.8,
+    "High":25443.9,
+    "Low":25433.8,
+    "Close":25443.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":432,
+    "Time":"14:36",
+    "Open":25444.5,
+    "High":25454.3,
+    "Low":25444.1,
+    "Close":25447.85
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":372,
+    "current Weight":284,
+    "Time":"14:37",
+    "Open":25450.5,
+    "High":25450.5,
+    "Low":25446.5,
+    "Close":25449.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":278,
+    "Time":"14:38",
+    "Open":25449.7,
+    "High":25450.5,
+    "Low":25436.1,
+    "Close":25437.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":379,
+    "Time":"14:39",
+    "Open":25438.8,
+    "High":25439.0,
+    "Low":25420.8,
+    "Close":25424.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":245,
+    "Time":"14:40",
+    "Open":25425.7,
+    "High":25429.9,
+    "Low":25424.0,
+    "Close":25427.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":272,
+    "Time":"14:41",
+    "Open":25429.4,
+    "High":25430.0,
+    "Low":25421.7,
+    "Close":25422.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":367,
+    "Time":"14:42",
+    "Open":25423.6,
+    "High":25424.2,
+    "Low":25408.5,
+    "Close":25409.55
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":288,
+    "Time":"14:43",
+    "Open":25409.8,
+    "High":25415.2,
+    "Low":25407.2,
+    "Close":25412.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":360,
+    "Time":"14:44",
+    "Open":25413.0,
+    "High":25414.7,
+    "Low":25409.7,
+    "Close":25412.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":374,
+    "Time":"14:45",
+    "Open":25415.1,
+    "High":25425.2,
+    "Low":25412.5,
+    "Close":25423.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":364,
+    "Time":"14:46",
+    "Open":25424.2,
+    "High":25424.4,
+    "Low":25406.5,
+    "Close":25409.15
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":322,
+    "Time":"14:47",
+    "Open":25409.2,
+    "High":25411.5,
+    "Low":25403.2,
+    "Close":25406.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":311,
+    "Time":"14:48",
+    "Open":25407.5,
+    "High":25409.7,
+    "Low":25401.8,
+    "Close":25402.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":370,
+    "current Weight":406,
+    "Time":"14:49",
+    "Open":25403.5,
+    "High":25405.1,
+    "Low":25397.8,
+    "Close":25404.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":707,
+    "Time":"14:50",
+    "Open":25404.0,
+    "High":25406.5,
+    "Low":25399.3,
+    "Close":25399.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":371,
+    "current Weight":487,
+    "Time":"14:51",
+    "Open":25401.2,
+    "High":25404.4,
+    "Low":25389.7,
+    "Close":25391.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":373,
+    "current Weight":887,
+    "Time":"14:52",
+    "Open":25392.5,
+    "High":25397.0,
+    "Low":25391.2,
+    "Close":25393.6
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":374,
+    "current Weight":796,
+    "Time":"14:53",
+    "Open":25393.8,
+    "High":25396.9,
+    "Low":25392.2,
+    "Close":25393.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":375,
+    "current Weight":812,
+    "Time":"14:54",
+    "Open":25393.2,
+    "High":25394.5,
+    "Low":25374.8,
+    "Close":25374.9
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":376,
+    "current Weight":639,
+    "Time":"14:55",
+    "Open":25375.5,
+    "High":25391.1,
+    "Low":25374.0,
+    "Close":25389.8
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":377,
+    "current Weight":468,
+    "Time":"14:56",
+    "Open":25390.1,
+    "High":25392.2,
+    "Low":25380.3,
+    "Close":25382.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":377,
+    "current Weight":610,
+    "Time":"14:57",
+    "Open":25383.8,
+    "High":25396.6,
+    "Low":25381.9,
+    "Close":25388.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":378,
+    "current Weight":637,
+    "Time":"14:58",
+    "Open":25389.3,
+    "High":25391.7,
+    "Low":25381.2,
+    "Close":25382.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":378,
+    "current Weight":503,
+    "Time":"14:59",
+    "Open":25383.2,
+    "High":25384.2,
+    "Low":25366.1,
+    "Close":25369.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":378,
+    "current Weight":431,
+    "Time":"15:00",
+    "Open":25370.0,
+    "High":25380.5,
+    "Low":25370.0,
+    "Close":25371.05
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":380,
+    "current Weight":873,
+    "Time":"15:01",
+    "Open":25371.5,
+    "High":25373.2,
+    "Low":25362.5,
+    "Close":25371.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":382,
+    "current Weight":1026,
+    "Time":"15:02",
+    "Open":25370.7,
+    "High":25384.0,
+    "Low":25369.8,
+    "Close":25383.35
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":383,
+    "current Weight":685,
+    "Time":"15:03",
+    "Open":25382.2,
+    "High":25383.7,
+    "Low":25367.3,
+    "Close":25368.0
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":384,
+    "current Weight":751,
+    "Time":"15:04",
+    "Open":25368.1,
+    "High":25370.8,
+    "Low":25361.7,
+    "Close":25363.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":385,
+    "current Weight":930,
+    "Time":"15:05",
+    "Open":25363.0,
+    "High":25372.3,
+    "Low":25360.8,
+    "Close":25370.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":386,
+    "current Weight":675,
+    "Time":"15:06",
+    "Open":25369.5,
+    "High":25374.2,
+    "Low":25365.8,
+    "Close":25367.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":387,
+    "current Weight":727,
+    "Time":"15:07",
+    "Open":25366.0,
+    "High":25368.5,
+    "Low":25359.1,
+    "Close":25361.75
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":388,
+    "current Weight":822,
+    "Time":"15:08",
+    "Open":25361.9,
+    "High":25374.0,
+    "Low":25360.5,
+    "Close":25370.65
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":391,
+    "current Weight":1238,
+    "Time":"15:09",
+    "Open":25370.1,
+    "High":25379.0,
+    "Low":25358.5,
+    "Close":25375.3
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":392,
+    "current Weight":844,
+    "Time":"15:10",
+    "Open":25376.3,
+    "High":25376.7,
+    "Low":25364.0,
+    "Close":25364.95
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":393,
+    "current Weight":808,
+    "Time":"15:11",
+    "Open":25365.0,
+    "High":25366.1,
+    "Low":25353.2,
+    "Close":25356.1
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":396,
+    "current Weight":1607,
+    "Time":"15:12",
+    "Open":25355.6,
+    "High":25362.0,
+    "Low":25343.8,
+    "Close":25355.45
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":400,
+    "current Weight":1835,
+    "Time":"15:13",
+    "Open":25355.0,
+    "High":25366.2,
+    "Low":25347.4,
+    "Close":25358.25
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":401,
+    "current Weight":483,
+    "Time":"15:14",
+    "Open":25360.4,
+    "High":25370.6,
+    "Low":25354.9,
+    "Close":25367.5
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":400,
+    "current Weight":0,
+    "Time":"15:15",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":398,
+    "current Weight":0,
+    "Time":"15:16",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":397,
+    "current Weight":0,
+    "Time":"15:17",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":396,
+    "current Weight":0,
+    "Time":"15:18",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":395,
+    "current Weight":0,
+    "Time":"15:19",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":394,
+    "current Weight":0,
+    "Time":"15:20",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":393,
+    "current Weight":0,
+    "Time":"15:21",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":392,
+    "current Weight":0,
+    "Time":"15:22",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":391,
+    "current Weight":0,
+    "Time":"15:23",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":390,
+    "current Weight":0,
+    "Time":"15:24",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":389,
+    "current Weight":0,
+    "Time":"15:25",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":388,
+    "current Weight":0,
+    "Time":"15:26",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":387,
+    "current Weight":0,
+    "Time":"15:27",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":386,
+    "current Weight":0,
+    "Time":"15:28",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  },
+  {
+    "Symbol":"NIFTY50-INDEX",
+    "Average weight till row":411,
+    "current Weight":9692,
+    "Time":"15:29",
+    "Open":25366.4,
+    "High":25366.4,
+    "Low":25366.4,
+    "Close":25366.4
+  }
+]
